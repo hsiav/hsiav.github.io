@@ -27,22 +27,23 @@
 
 ### 直接看 价格性价比结论 墙宇宙 VPN价格 测速比较图
 
-**先看购买结论：** 如果你人在国内，当前最重视大厂品牌、App 体验、客服与长期维护资源，可以先看 <a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a>。本站每天更新测速图，重点不是只看理论速度，而是谁能连、能稳定连、购买和退款规则是否清楚；目前本站先把 ExpressVPN 放在前面。2026年11月26日活动页显示 Basic 为2年+4个月、首28个月共78.12美元(等值每月2.79美元，约￥20人民币/月)，之后每年续费99.95美元。想先短期测试，可以看有 3 天试用的 FlowVPN；只想买一年并能顺利完成付款，可比较 StrongVPN；需要很多设备同时使用，再看 Surfshark。
+**先看购买结论：** 如果你人在国内，当前最重视大厂品牌、App 体验、客服与长期维护资源，可以先看 <a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a>。本站每天更新测速图，重点不是只看理论速度，而是谁能连、能稳定连、购买和退款规则是否清楚；目前本站先把 ExpressVPN 放在前面。12月2日至15日节日活动：Basic 为2年+4个月，首28个月一次付83.72美元（约￥601人民币，等值每月2.99美元），之后每年续费99.95美元。想先短期测试，可以看有 3 天试用的 FlowVPN；只想买一年并能顺利完成付款，可比较 StrongVPN；需要很多设备同时使用，再看 Surfshark。
 
 **ExpressVPN 购买前先看这两点：**
 - **中国连线：** 中国网络环境会变化，本站持续观察和测速；购买前请用你自己的网络确认官网能够打开，并在购买后尽快测试常用设备和线路。
-- **价格与退款：** 2026年11月26日活动页显示 Basic 首28个月共 **78.12美元 / 约￥561人民币**，等值每月 **2.79美元 / 约￥20人民币**，之后每年续费 **99.95美元 / 约￥718人民币**；活动、税费和续费请以结账页为准。购买后可利用 30 天退款保证实际测试是否适合自己的网络。
+- **价格与退款：** 12月2日至15日节日活动：Basic 首28个月一次付 **83.72美元 / 约￥601人民币**，等值每月 **2.99美元 / 约￥21.5人民币**，之后每年续费 **99.95美元 / 约￥718人民币**；活动、税费和续费请以结账页为准。购买后可利用 30 天退款保证实际测试是否适合自己的网络。
 
 
 
-<!-- EXPRESSVPN_BLACK_FRIDAY_2026_START -->
-<div style="border: 2px solid #da3940; padding: 15px 18px; margin: 18px 0 24px; background: #fff7f7;">
-  <p style="margin-top: 0;"><strong>ExpressVPN Black Friday 延长活动：仅至 2026 年 12 月 2 日</strong></p>
-  <p>24 个月方案加送 4 个月：Basic 每月等值 <strong>2.79 美元（约￥20，81% off）/ 2.39 欧元</strong>；Advanced 每月等值 <strong>3.99 美元（约￥29，76% off）/ 3.49 欧元</strong>；Pro 每月等值 <strong>6.99 美元（约￥50，69% off）/ 5.99 欧元（70% off）</strong>。</p>
-  <p><a rel="nofollow noopener" target="_blank" href="https://go.expressvpn.com/c/3828265/3729112/16063"><strong>查看 ExpressVPN Black Friday 官方活动页</strong></a></p>
-  <p style="margin-bottom: 0; font-size: 0.92em;">这是限时活动；方案、税费、实际总收费与续费金额请以结账页为准。</p>
+<!-- EXPRESSVPN_HOLIDAY_2026_START -->
+<div id="expressvpn-holiday-2026" style="border: 2px solid #da3940; padding: 15px 18px; margin: 18px 0 24px; background: #fff7f7;">
+  <p style="margin-top: 0;"><strong>ExpressVPN 节日优惠：2026 年 12 月 2 日至 15 日</strong></p>
+  <p>24 个月加送 4 个月：<strong>Basic 首期一次付 83.72 美元（约￥601），等值每月 2.99 美元（约￥21.5）</strong>。</p>
+  <p>Advanced 等值每月 4.49 美元，首期 125.72 美元（约￥903）；Pro 等值每月 7.49 美元，首期 209.72 美元（约￥1506）。</p>
+  <p><a rel="nofollow noopener" target="_blank" href="https://go.expressvpn.com/c/3828265/3729112/16063"><strong>查看 ExpressVPN 官方节日优惠</strong></a></p>
+  <p style="margin-bottom: 0; font-size: 0.92em;">首期为 28 个月，一次付费。Basic 之后每年续费 99.95 美元；税费、优惠和最终金额以结账页为准。</p>
 </div>
-<!-- EXPRESSVPN_BLACK_FRIDAY_2026_END -->
+<!-- EXPRESSVPN_HOLIDAY_2026_END -->
 
 #### 墙宇宙 VPN 速度测试图，包含上传跟下载速度。
 
@@ -57,7 +58,7 @@
 FlowVPN 排在第二，适合先用 3 天试用确认自己的网络；StrongVPN 排在第三，首年总价清楚、适合只买一年，但购买前要确认自己能够完成付款；Surfshark 排在第四，主要优势是无限设备，低价通常需要两年或长约。
 
 
-- **如果重视大厂品牌、App 体验和长期维护，先看<a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a>；目前 Basic 首28个月78.12美元(等值每月2.79美元)，之后每年续费99.95美元，税费与最终价格以结账页为准。**
+- **如果重视大厂品牌、App 体验和长期维护，先看<a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a>；节日活动期间，Basic 首28个月一次付83.72美元（等值每月2.99美元），之后每年续费99.95美元，税费与最终价格以结账页为准。**
 - **如果想先测试再决定，可看<a rel="nofollow noopener" href="https://www.flowvpx.com/sign-up/?locale=zh-cn&special=FREETRIAL&r=35-890485.w_github">FlowVPN 3 天试用</a>，适合短期测试或临时备用。**
 - **如果只想买一年并能顺利完成付款，再比较<a href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title">StrongVPN 中文优惠</a>；首年53.99美元(约￥388人民币)，之后续费89.99美元。**
 - **如果家里有很多手机、电脑和电视，再看<a href="https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=fanqiang">Surfshark</a>；优势是无限设备，但低价通常需要两年/长约。**
@@ -66,16 +67,16 @@ FlowVPN 排在第二，适合先用 3 天试用确认自己的网络；StrongVPN
 
 | 推荐的VPN | 最优惠买法(时间) | 一个月价格(美元/人民币)  | 总价(美元/人民币) | 特色 | 目前付款方式 |
 | ------------- | ------------- | ----- | ----- | ----- | ----- | 
-| <a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a> | 2年+4个月活动 | $2.79 / 约￥20人民币 | 首28个月$78.12 / 约￥561人民币；之后$99.95 / 约￥718人民币/年 | 大厂优先方案；10台设备；30天退款保证；适合重视App、客服与长期维护的人 | 银行卡、PayPal等；税费与最终金额以结账页为准 |
+| <a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a> | 节日活动：2年+4个月 | 等值$2.99 / 约￥21.5人民币 | 首28个月一次付$83.72 / 约￥601人民币；之后$99.95 / 约￥718人民币/年 | 大厂优先方案；10台设备；30天退款保证；适合重视App、客服与长期维护的人 | 银行卡、PayPal等；税费与最终金额以结账页为准 |
 | <a rel="nofollow noopener" href="https://www.flowvpx.com/sign-up/?locale=zh-cn&special=FREETRIAL&r=35-890485.w_github">FlowVPN(短期免费试用)</a> | 先试用再决定 | 单月$6.99 / 约￥50；年约$3.33 / 约￥24 | 3天试用；1年特价约$39.99 / 约￥287(原$49.99 / 约￥359) | 适合用 3 天试用先确认网络；长期大厂方案可比较 ExpressVPN | PayPal；以账号页面为准 |
 | <a rel="nofollow noopener" href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" target="_blank">StrongVPN</a> | 一次买一年 | $4.50 / 约￥32人民币 | $53.99 / 约￥388人民币 首年 | 一年方案最清楚；重点是中国能不能连、能不能稳定连；一年内比 ExpressVPN 便宜很多 | 银联信用卡、Visa、Mastercard、American Express、Discover、PayPal；银联借记卡可通过 PayPal 使用 |
 | <a rel="nofollow noopener" href="https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=fanqiang">Surfshark</a> | 2年/长约 | $1.99 / 约￥14起 | Starter约$53.73 / 约￥386(+税)；续费约$79 / 约￥567/年 | 要买两年/长约才便宜；只适合需要无限多设备；不是一年内最便宜选择 | 银行卡、PayPal等；以结账页为准 |
 
 ### 墙宇宙 VPN价格 比较图 怎样购买最便宜 (中国翻墙VPN购买的最佳策略)
 
-上表价格为 2026-11-26 依各官方/联盟落地页查到的公开价格，人民币用 1 USD ≈ 7.18 CNY 粗算。人在国内选 VPN，第一件事不是最高速度，而是能不能连上、能不能稳定使用，第二件事才是价格。目前本站先把 ExpressVPN 放在前面，适合愿意为大厂品牌、App 体验、客服和长期维护资源支付较高费用的人；FlowVPN 放第二，适合用 3 天试用先确认网络；StrongVPN 放第三，适合只买一年且能顺利完成付款的人；Surfshark 放第四，适合需要无限设备并愿意购买两年/长约的人。
+上表 ExpressVPN 为 2026 年 12 月 2 日至 15 日节日活动价；其他方案保留 2026-11-26 的公开参考价，人民币用 1 USD ≈ 7.18 CNY 粗算。人在国内选 VPN，第一件事不是最高速度，而是能不能连上、能不能稳定使用，第二件事才是价格。目前本站先把 ExpressVPN 放在前面，适合愿意为大厂品牌、App 体验、客服和长期维护资源支付较高费用的人；FlowVPN 放第二，适合用 3 天试用先确认网络；StrongVPN 放第三，适合只买一年且能顺利完成付款的人；Surfshark 放第四，适合需要无限设备并愿意购买两年/长约的人。
 
-- 如果预算足够、重视大厂品牌、客户端体验与稳定维护，先看<a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a>；目前 Basic 首28个月78.12美元(等值每月2.79美元)，之后每年续费99.95美元，并在 30 天退款期内尽快测试
+- 如果预算足够、重视大厂品牌、客户端体验与稳定维护，先看<a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a>；节日活动期间，Basic 首28个月一次付83.72美元（等值每月2.99美元），之后每年续费99.95美元，并在 30 天退款期内尽快测试
 - 如果希望先测试自己的网络，再看<a rel="nofollow noopener" href="https://www.flowvpx.com/sign-up/?locale=zh-cn&special=FREETRIAL&r=35-890485.w_github">FlowVPN 3 天试用</a>；适合学生、短期测试或临时备用
 - 如果只想一次购买一年并能顺利完成付款，再比较<a href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title">StrongVPN</a>；首年53.99美元(约￥388人民币)，之后续费89.99美元
 - 如果家里设备很多，可以考虑<a href="https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=fanqiang">Surfshark</a>；重点是无限设备，但低价通常需要两年/长约
@@ -282,7 +283,7 @@ ExpressVPN 的隐私保护使用工业级加密。Diffie-Helman 密钥交换可�
 - 工业级加密
 
 
-截至2026年11月26日，本站 ExpressVPN 官方特价链接显示 Basic 为2年+4个月，首28个月共78.12美元(等值每月2.79美元)，之后每年续费99.95美元。活动期限、税费和最终结账金额可能变化，付款前请再次核对，并在30天退款保证期间尽快测试自己的网络与设备。
+2026年12月2日至15日，ExpressVPN 节日活动的 Basic 为2年+4个月，首28个月一次付83.72美元（约￥601人民币，等值每月2.99美元），之后每年续费99.95美元。活动期限、税费和最终结账金额可能变化，付款前请再次核对，并在30天退款保证期间尽快测试自己的网络与设备。
 
 
 **安装 Android 或 iOS 应用程序可以获得 7 天的试用期，ExpressVPN 的 30 天退款保证也让您可以安全地为自己检查服务**
