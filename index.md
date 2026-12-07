@@ -21,6 +21,7 @@
         <a href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" style="padding: 10px 20px; background: #52c41a; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">StrongVPN (实测可用)</a>
         <a href="https://go.expressvpn.com/c/3828265/1462855/16063" style="padding: 10px 20px; background: #faad14; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">ExpressVPN (大厂)</a>
     </div>
+    <p style="font-size: 15px; color: #434343; margin: 12px 0 0;"><a href="https://support.strongtech.org/hc/zh-cn/articles/59596178767515" style="font-weight: bold; color: #0958d9; text-decoration: underline;">StrongVPN 官方付款教程（含视频）</a>：银联信用卡直接结账，银联借记卡绑定 PayPal 后付款。</p>
 </div>
 
 ### 直接看 价格性价比结论 墙宇宙 VPN价格 测速比较图
@@ -30,8 +31,6 @@
 **StrongVPN 购买前先看这两点：**
 - **中国连线：** 本站持续观察和测速，重点看人在国内能不能连、能不能稳定连；购买前请用你自己的网络确认官网可打开。
 - **一年价格：** StrongVPN 首年实际收费 **53.99美元 / 约388人民币**，平均每月约 **4.50美元 / 约32人民币**，一年内明显低于 ExpressVPN；之后续费为 **89.99美元**。
-
-付款方式：银联信用卡可直接结账，银联借记卡绑定 PayPal 后付款。[官方中文付款教程（含视频）](https://support.strongtech.org/hc/zh-cn/articles/59596178767515)
 
 
 
