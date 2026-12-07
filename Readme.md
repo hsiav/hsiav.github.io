@@ -31,6 +31,8 @@
 - **中国连线：** 本站持续观察和测速，重点看人在国内能不能连、能不能稳定连；购买前请用你自己的网络确认官网可打开。
 - **一年价格：** StrongVPN 首年实际收费 **53.99美元 / 约388人民币**，平均每月约 **4.50美元 / 约32人民币**，一年内明显低于 ExpressVPN；之后续费为 **89.99美元**。
 
+付款方式：银联信用卡可直接结账，银联借记卡绑定 PayPal 后付款。[官方中文付款教程（含视频）](https://support.strongtech.org/hc/zh-cn/articles/59596178767515)
+
 
 
 <!-- EXPRESSVPN_HOLIDAY_2026_START -->
@@ -64,7 +66,7 @@
 
 | 推荐的VPN | 最优惠买法(时间) | 一个月价格(美元/人民币)  | 总价(美元/人民币) | 特色 | 目前付款方式 |
 | ------------- | ------------- | ----- | ----- | ----- | ----- | 
-| <a rel="nofollow noopener" href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" target="_blank">StrongVPN</a> | 一次买一年 | $4.50 / 约￥32人民币 | $53.99 / 约￥388人民币 首年 | 一年方案最清楚；重点是中国能不能连、能不能稳定连；一年内比 ExpressVPN 便宜很多 | 银联信用卡、Visa、Mastercard、American Express、Discover、PayPal；银联借记卡可通过 PayPal 使用 |
+| <a rel="nofollow noopener" href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" target="_blank">StrongVPN</a> | 一次买一年 | $4.50 / 约￥32人民币 | $53.99 / 约￥388人民币 首年 | 一年方案最清楚；重点是中国能不能连、能不能稳定连；一年内比 ExpressVPN 便宜很多 | 银联信用卡可直接结账；银联借记卡绑定 PayPal 后付款；也支持 Visa、Mastercard、American Express、Discover 和 PayPal。[官方付款教程](https://support.strongtech.org/hc/zh-cn/articles/59596178767515) |
 | <a rel="nofollow noopener" href="https://go.expressvpn.com/c/3828265/1462855/16063">ExpressVPN 官方特价</a> | 节日活动：2年+4个月 | 等值$2.99 / 约￥21.5人民币 | 首28个月一次付$83.72 / 约￥601人民币；之后$99.95 / 约￥718人民币/年 | 高价大厂方案；适合预算高、愿意为品牌和稳定性多付年费的用户 | 银行卡、PayPal等；以结账页为准 |
 | <a rel="nofollow noopener" href="https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=fanqiang">Surfshark</a> | 2年/长约 | $1.99 / 约￥14起 | Starter约$53.73 / 约￥386(+税)；续费约$79 / 约￥567/年 | 要买两年/长约才便宜；只适合需要无限多设备；不是一年内最便宜选择 | 银行卡、PayPal等；以结账页为准 |
 | <a rel="nofollow noopener" href="https://www.flowvpx.com/sign-up/?locale=zh-cn&special=FREETRIAL&r=35-890485.w_github">FlowVPN(短期免费试用)</a> | 先试用再决定 | 单月$6.99 / 约￥50；年约$3.33 / 约￥24 | 3天试用；1年特价约$39.99 / 约￥287(原$49.99 / 约￥359) | 适合学生、短期测试/备用；长期使用建议先确认 StrongVPN 的连线表现 | PayPal；以账号页面为准 |
@@ -440,7 +442,7 @@ Surfshark是一家位于英属维尔京群岛的VPN服务提供商，和ExpressV
 
 第一步骤: 前往本站的专属优惠 <a rel="nofollow noopener" href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" target="_blank">StrongVPN</a>，点选start now (参照下图)
 
-付款时可参考 [StrongVPN 官方中文付款教程（含视频）](https://support.strongtech.org/hc/zh-cn/articles/59596178767515)：银联信用卡可在结账页支付；银联借记卡可按教程通过 PayPal 付款。
+付款时可参考 [StrongVPN 官方中文付款教程（含视频）](https://support.strongtech.org/hc/zh-cn/articles/59596178767515)：银联信用卡可直接结账；使用银联借记卡时，先绑定 PayPal，再选择 PayPal 付款。
 
 <img src="./image/strong/s1-1.PNG" alt="drawing" width="1000"/>
 
