@@ -21,7 +21,7 @@
         <a href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" style="padding: 10px 20px; background: #52c41a; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">StrongVPN (实测可用)</a>
         <a href="https://go.expressvpn.com/c/3828265/1462855/16063" style="padding: 10px 20px; background: #faad14; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">ExpressVPN (大厂)</a>
     </div>
-    <p style="font-size: 15px; color: #434343; margin: 12px 0 0;"><a href="https://support.strongtech.org/hc/zh-cn/articles/59596178767515" style="font-weight: bold; color: #0958d9; text-decoration: underline;">StrongVPN 官方付款教程（含视频）</a>：银联信用卡直接结账，银联借记卡绑定 PayPal 后付款。</p>
+    <p style="font-size: 15px; color: #434343; margin: 12px 0 0;"><a href="https://support.strongtech.org/hc/zh-cn/articles/59596178767515" style="font-weight: bold; color: #0958d9; text-decoration: underline;">StrongVPN 官方付款教程（含视频）</a>：可用 Visa、Mastercard 等信用卡直接付款，也可选择 PayPal。</p>
     <p style="font-size: 15px; color: #434343; margin: 8px 0 0;"><a href="https://www.expressvpn.com/support/manage-account/what-payment-methods-does-expressvpn-accept/" style="font-weight: bold; color: #0958d9; text-decoration: underline;">ExpressVPN 官方付款说明</a>：支持信用卡、借记卡及 PayPal，具体以结账页显示为准。</p>
 </div>
 
