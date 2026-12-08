@@ -438,24 +438,16 @@ Surfshark是一家位于英属维尔京群岛的VPN服务提供商，和ExpressV
 
 <a name="strongvpn手把手购买教学"></a>
 ## StrongVPN手把手购买教学
-如果只想买一年、希望价格明显低于 ExpressVPN，可以先看 StrongVPN；如果 StrongVPN 官网暂时打不开，也可以用 FlowVPN 试用作为临时备用。
 
-第一步骤: 前往本站的专属优惠 <a rel="nofollow noopener" href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" target="_blank">StrongVPN</a>，点选start now (参照下图)
-
-付款时可参考 [StrongVPN 官方中文付款教程（含视频）](https://support.strongtech.org/hc/zh-cn/articles/59596178767515)：银联信用卡可直接结账；使用银联借记卡时，先绑定 PayPal，再选择 PayPal 付款。
-
-<img src="./image/strong/s1-1.PNG" alt="drawing" width="1000"/>
-
-第二步骤: 如果你开启后发现你没办法购买，因为你正在使用其他VPN，这时候可以先透过注册 FlowVPN(注册方式可以参考下方的 FlowVPN 安装教学)。FlowVPN 有短期试用，你可以先用它打开 StrongVPN 购买页面。
-
-<img src="./image/strong/s2-1.PNG" alt="drawing" width="1000"/>
-
-注册完 FlowVPN 以后，选择UK，你会发现你就可以购买囉。左边的一次买一年首年53.99美元（约￥388人民币），之后自动续费89.99美元（约￥646人民币）。
+1. **打开优惠页。** 点击 <a rel="nofollow noopener" href="https://strongtech.org/cn/exclusive/?tr_aid=60d96b5810e50&chan=w_github&data1=fanqiang&data2=title" target="_blank">StrongVPN 中文优惠</a>。
+2. **选择年费方案。** 选择 Annual Plan（年费方案），首年 53.99 美元，之后续费 89.99 美元。
+3. **完成结账。** 选择结账页提供的付款方式，核对首期金额和续费条款后提交。
 
 <img src="./image/strong/strongvpn-annual-plan-53-99-20261113.png" alt="StrongVPN 年度方案首年 53.99 美元，续费 89.99 美元" width="1000"/>
 
-第三步骤: 往下滑到付款区域，按照结账页提示完成付款，并在提交前核对币种、首期总额和自动续费。
+需要查看操作演示，可参考 [StrongVPN 官方中文付款教程（含视频）](https://support.strongtech.org/hc/zh-cn/articles/59596178767515)。
 
+**仅在官网打不开时：** 可把 FlowVPN 当作临时备用。能直接打开优惠页，就不需要注册 FlowVPN。
 
 ### 移动设备（Android / iOS)上的StrongVPN设置教程
 <a name="移动设备-Android-iOS-上的StrongVPN设置教程"></a>
